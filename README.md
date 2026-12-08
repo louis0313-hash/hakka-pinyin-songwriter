@@ -18,4 +18,4 @@
 * **人工調整與文化校對**：調整客家藍染與米白宣紙視覺配色，並校對客語詞彙拼音與文化意象說明。
 
 ## 🌐 線上部署連結
-* **Render 線上網址**：`（部署完成後請將 Render 網址貼在此處）`
+* **Render 線上網址**：`（https://hakka-pinyin-songwriter-1.onrender.com）`
